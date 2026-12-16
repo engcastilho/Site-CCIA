@@ -105,16 +105,26 @@ nav .btn{padding:10px 22px;font-size:14px;color:#fff}
 .step p{color:var(--muted);font-size:15px}
 /* modules */
 .mods{background:var(--bg2)}
-.carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;--pad:max(24px,calc((100vw - 1120px)/2));padding:56px var(--pad) 20px;scroll-padding-inline:var(--pad);margin-top:0;scrollbar-width:thin;scrollbar-color:var(--purple) transparent;-webkit-overflow-scrolling:touch}
-.mod{flex:0 0 clamp(200px,22vw,252px);aspect-ratio:9/16;scroll-snap-align:start;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#161417;position:relative;transition:transform .25s,border-color .25s,box-shadow .25s}
-.mod:hover{transform:translateY(-6px);border-color:var(--purple);box-shadow:0 20px 50px -20px var(--purple)}
+.modgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1000px;margin:56px auto 0;perspective:1200px}
+.mod{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#161417;
+  opacity:0;transform:translateY(46px) scale(.94);
+  transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1),border-color .25s,box-shadow .25s;
+  transition-delay:var(--d,0s);will-change:transform}
+.mod.in{opacity:1;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));animation:floaty 7s ease-in-out var(--fd,0s) infinite}
+.mod.done{transition-delay:0s}
+.mod.in:hover{--sc:1.04;border-color:var(--purple);box-shadow:0 26px 60px -18px var(--purple);transition:transform .12s linear,border-color .25s,box-shadow .25s;animation-play-state:paused;z-index:2}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -8px}}
 .mod img{display:block;width:100%;height:100%;object-fit:cover}
+.mod::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.22),transparent 45%)}
+.mod.in:hover::after{opacity:1}
 .mod.txt{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px}
-.mod.txt h3{display:inline-block;padding:.12em .25em .18em;font-family:var(--serif);font-style:italic;font-size:38px;line-height:1.05;background:linear-gradient(90deg,#fff,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mod.txt h3{display:inline-block;padding:.12em .25em .18em;font-family:var(--serif);font-style:italic;font-size:32px;line-height:1.05;background:linear-gradient(90deg,#fff,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
 .mod.more{display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:radial-gradient(ellipse at 50% 40%,rgba(124,58,237,.35),#161417 70%);border-style:dashed;border-color:var(--purple)}
 .mod.more span{display:inline-block;padding:.1em .25em .18em;font-family:var(--serif);font-style:italic;font-weight:700;font-size:36px;line-height:1.1;color:var(--lilac)}
-.hint{margin-top:8px;color:var(--muted);font-size:13px}
-
+.mod.more{grid-column:1/-1;aspect-ratio:auto;min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 50%,rgba(124,58,237,.35),#161417 75%);border-style:dashed;border-color:var(--purple)}
+.mod.more span{display:inline-block;padding:.1em .25em .18em;font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(28px,4vw,44px);line-height:1.1;color:var(--lilac)}
+@media(prefers-reduced-motion:reduce){.mod{opacity:1;transform:none;transition:none}.mod.in{animation:none}}
+@media(max-width:860px){.modgrid{grid-template-columns:repeat(2,1fr);gap:14px}.mod.txt{padding:6px}.mod.txt h3{font-size:clamp(17px,4.9vw,28px);padding:.12em .08em .18em}}
 /* author */
 .author .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
 .author ul{list-style:none;margin-top:24px;display:grid;gap:12px}
@@ -244,7 +254,7 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
     <h2>Uma prévia do que você vai estudar e aprender… e muito mais</h2>
     <p class="sub">Uma trilha completa, do básico ao avançado, na ordem certa para quem está começando. E o conteúdo não para: novas aulas e módulos chegam ao longo do ano.</p>
   </div>
-  <div class="carousel" tabindex="0" aria-label="Módulos do curso">
+  <div class="wrap"><div class="modgrid">
       <div class="mod"><img src="assets/modulos/historia-da-ia.jpg" alt="História da IA" loading="lazy" width="540" height="960"></div>
       <div class="mod txt"><h3>Princípios e fundamentos</h3></div>
       <div class="mod txt"><h3>Claude</h3></div>
@@ -258,8 +268,7 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
       <div class="mod"><img src="assets/modulos/criando-ferramentas.jpg" alt="Criando Ferramentas" loading="lazy" width="540" height="960"></div>
       <div class="mod"><img src="assets/modulos/agentes-de-ia.jpg" alt="Agentes de IA" loading="lazy" width="540" height="960"></div>
       <div class="mod more"><span>e muito mais…</span></div>
-  </div>
-  <div class="wrap center"><p class="hint">Arraste para o lado para ver todos os módulos →</p></div>
+  </div></div>
 </section>
 
 <!-- PROFESSOR -->
@@ -375,6 +384,19 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
     document.getElementById('cd-top').textContent=p(h)+':'+p(m)+':'+p(sec);
   }
   tick(); setInterval(tick,1000);
+})();
+(function(){
+  const mods=[...document.querySelectorAll('.mod')];
+  mods.forEach((m,i)=>{m.style.setProperty('--d',((i%4)*0.12+Math.floor(i/4)*0.05)+'s');m.style.setProperty('--fd',(-(i*0.9))+'s')});
+  const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');setTimeout(()=>e.target.classList.add('done'),1400);mo.unobserve(e.target)}}),{threshold:.12});
+  mods.forEach(m=>mo.observe(m));
+  if(matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    mods.forEach(m=>{
+      m.addEventListener('pointermove',e=>{const r=m.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+        m.style.setProperty('--ry',((x-.5)*14)+'deg');m.style.setProperty('--rx',((.5-y)*14)+'deg');m.style.setProperty('--mx',x*100+'%');m.style.setProperty('--my',y*100+'%')});
+      m.addEventListener('pointerleave',()=>{m.style.setProperty('--rx','0deg');m.style.setProperty('--ry','0deg')});
+    });
+  }
 })();
 document.getElementById('y').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
