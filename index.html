@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CCIA School — Aprenda Inteligência Artificial</title>
-<meta name="description" content="Potencialize o que você é capaz de fazer. Aprenda IA do zero com Claude, ChatGPT, Gemini e gestão com IA na CCIA School.">
+<meta name="description" content="Aprenda Inteligência Artificial do zero, mesmo sendo leigo: história, linguagem dos termos, ferramentas e como usá-las. CCIA School.">
 <meta property="og:title" content="CCIA School — Aprenda Inteligência Artificial">
 <meta property="og:description" content="Potencialize o que você é capaz de fazer.">
 <meta property="og:type" content="website">
@@ -93,6 +93,12 @@ nav .btn{padding:10px 22px;font-size:14px;color:#fff}
 .card h3{font-size:19px;margin-bottom:8px}
 .card p{color:var(--muted);font-size:15px}
 
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px;text-align:left;position:relative}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px;transition:border-color .2s,transform .2s}
+.step:hover{border-color:var(--purple);transform:translateY(-4px)}
+.step .num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--purple),#5b21b6);font-family:var(--serif);font-style:italic;font-weight:700;font-size:20px;margin-bottom:16px}
+.step h3{font-size:18px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15px}
 /* modules */
 .mods{background:var(--bg2)}
 .carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;--pad:max(24px,calc((100vw - 1120px)/2));padding:56px var(--pad) 20px;scroll-padding-inline:var(--pad);margin-top:0;scrollbar-width:thin;scrollbar-color:var(--purple) transparent;-webkit-overflow-scrolling:touch}
@@ -143,13 +149,13 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
   nav a:not(.btn){display:none}
   .author .wrap{grid-template-columns:1fr}
   .photo{max-width:360px;margin:0 auto}
-  .grid3{grid-template-columns:1fr 1fr}
+  .grid3,.steps{grid-template-columns:1fr 1fr}
   .stats .wrap{grid-template-columns:1fr 1fr}
   .stat:nth-child(2){border-right:0}
   .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
   section{padding:72px 0}
 }
-@media(max-width:560px){.grid3{grid-template-columns:1fr}}
+@media(max-width:560px){.grid3,.steps{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -172,8 +178,8 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
 <section class="hero">
   <div class="banner"><img src="assets/banner.jpg" alt="CCIA School — Aprenda Inteligência Artificial. Potencialize o que você é capaz de fazer." fetchpriority="high"></div>
   <div class="wrap hero-copy">
-    <h1>Domine a IA e <span style="color:var(--purple2)">potencialize</span> o que você é capaz de fazer.</h1>
-    <p>Do zero ao uso profissional: aprenda Claude, ChatGPT e Gemini e a gerir sua vida e seu negócio com IA, em aulas diretas e práticas.</p>
+    <h1>Aprenda IA <span style="color:var(--purple2)">do zero</span>, mesmo sem entender nada de tecnologia.</h1>
+    <p>Da história da IA até o uso no dia a dia: você entende a linguagem dos termos, conhece as principais ferramentas e aprende a usá-las, passo a passo e sem complicação.</p>
     <div class="cta">
       <a href="#oferta" class="btn">Quero começar agora →</a>
       <a href="#modulos" class="btn ghost">Ver o conteúdo</a>
@@ -192,20 +198,21 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
     <div class="stat"><b>12</b><span>módulos completos</span></div>
     <div class="stat"><b>XX+</b><span>aulas práticas</span></div>
     <div class="stat"><b>XX+</b><span>alunos</span></div>
-    <div class="stat"><b>100%</b><span>online e no seu ritmo</span></div>
+    <div class="stat"><b>100%</b><span>do zero, no seu ritmo</span></div>
   </div>
 </section>
 
 <!-- POR QUE -->
 <section id="metodo">
   <div class="wrap center">
-    <span class="eyebrow">Por que a CCIA</span>
-    <h2>A IA não vai te substituir.<br>Quem sabe usá-la, sim.</h2>
-    <p class="sub">Enquanto a maioria só "conversa" com a IA, você vai aprender a extrair resultado real dela.</p>
-    <div class="grid3" style="text-align:left">
-      <div class="card rv"><div class="ic">🧭</div><h3>Do zero, sem enrolação</h3><p>Entenda a história e os princípios por trás da IA antes de usar as ferramentas — e nunca mais dependa de "prompt pronto".</p></div>
-      <div class="card rv"><div class="ic">🛠️</div><h3>As ferramentas que importam</h3><p>Claude, ChatGPT e Gemini lado a lado: quando usar cada uma e como tirar o máximo de todas.</p></div>
-      <div class="card rv"><div class="ic">📈</div><h3>Aplicação na vida real</h3><p>Gestão com IA para ganhar tempo, tomar melhores decisões e entregar mais, no trabalho e no negócio.</p></div>
+    <span class="eyebrow">Feito para leigos</span>
+    <h2>Você não precisa saber nada.<br>A gente começa do começo.</h2>
+    <p class="sub">Sem jargão e sem pressa: primeiro você entende, depois você usa. Ninguém fica para trás.</p>
+    <div class="steps">
+      <div class="step rv"><span class="num">1</span><h3>Entenda de onde veio</h3><p>A história da IA, dos primeiros computadores aos modelos de hoje, para você saber o que ela é e o que ela não é.</p></div>
+      <div class="step rv"><span class="num">2</span><h3>Fale a língua da IA</h3><p>Prompt, modelo, token, agente, alucinação: os termos explicados em português claro, com exemplos do dia a dia.</p></div>
+      <div class="step rv"><span class="num">3</span><h3>Conheça as ferramentas</h3><p>Claude, ChatGPT, Gemini e Notion lado a lado: o que cada uma faz melhor e qual escolher para cada situação.</p></div>
+      <div class="step rv"><span class="num">4</span><h3>Use na prática</h3><p>Do primeiro comando a automações, agentes e ferramentas próprias, aplicando no seu trabalho e na sua vida.</p></div>
     </div>
   </div>
 </section>
@@ -215,7 +222,7 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
   <div class="wrap center">
     <span class="eyebrow">Conteúdo</span>
     <h2>O que você vai aprender</h2>
-    <p class="sub">Uma trilha completa, organizada em módulos, dentro da plataforma CCIA.</p>
+    <p class="sub">Uma trilha completa, do básico ao avançado, na ordem certa para quem está começando.</p>
   </div>
   <div class="carousel" tabindex="0" aria-label="Módulos do curso">
       <div class="mod"><img src="assets/modulos/historia-da-ia.jpg" alt="História da IA" loading="lazy" width="540" height="960"></div>
@@ -279,7 +286,8 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
       <div style="color:var(--muted);margin-top:4px">pagamento único · acesso por 12 meses</div>
       <ul>
         <li>12 módulos: de História da IA a Agentes de IA</li>
-        <li>Claude, ChatGPT, Gemini e Notion na prática</li>
+        <li>Do zero: história, termos, ferramentas e prática</li>
+        <li>Claude, ChatGPT, Gemini e Notion passo a passo</li>
         <li>Acesso por 1 ano à plataforma</li>
         <li>Suporte para tirar dúvidas</li>
         <li>Atualizações de conteúdo durante o acesso</li>
@@ -297,7 +305,7 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
     <span class="eyebrow">Dúvidas</span>
     <h2>Perguntas frequentes</h2>
     <div class="faq" style="text-align:left">
-      <details><summary>Preciso ter conhecimento prévio de IA?</summary><p>Não. A trilha começa do zero, com a história e os fundamentos, e evolui até o uso avançado.</p></details>
+      <details><summary>Sou leigo. Vou conseguir acompanhar?</summary><p>Sim, o curso foi pensado para quem nunca estudou IA nem tecnologia. Você começa pela história, aprende o significado dos termos e só então passa para as ferramentas e a prática, no seu ritmo.</p></details>
       <details><summary>Como recebo o acesso?</summary><p>Logo após a confirmação do pagamento você recebe o acesso à plataforma por e-mail.</p></details>
       <details><summary>Por quanto tempo tenho acesso?</summary><p>O plano é o Acesso Anual: você tem 12 meses de acesso a toda a plataforma e aos módulos.</p></details>
       <details><summary>As ferramentas são pagas?</summary><p>[ Explique o que dá para fazer nas versões gratuitas de Claude, ChatGPT e Gemini. ]</p></details>
@@ -309,8 +317,8 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
 <!-- CTA FINAL -->
 <section class="final">
   <div class="wrap center">
-    <h2>Potencialize o que você<br>é capaz de fazer.</h2>
-    <p class="sub" style="margin-bottom:32px">O melhor momento para aprender IA é agora.</p>
+    <h2>Comece do zero e<br>potencialize o que você faz.</h2>
+    <p class="sub" style="margin-bottom:32px">Quem aprende IA agora sai na frente. Você não precisa ser técnico para começar.</p>
     <a href="#oferta" class="btn">Quero entrar na CCIA School →</a>
   </div>
 </section>
