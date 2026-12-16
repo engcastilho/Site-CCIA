@@ -130,6 +130,11 @@ nav .btn{padding:10px 22px;font-size:14px;color:#fff}
 .quote{font-size:15px;color:#cfcbe0}
 .quote footer{margin-top:16px;color:var(--muted);font-size:13px}
 
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:48px;text-align:left}
+.two h3{font-size:20px;margin-bottom:18px}
+ul.chk{list-style:none;display:grid;gap:14px}
+ul.chk li{color:#cfcbe0;font-size:15px;padding-left:26px;position:relative}
+ul.chk li::before{content:"✦";color:var(--purple2);position:absolute;left:0}
 /* faq */
 .faq{max-width:760px;margin:56px auto 0}
 details{border-bottom:1px solid var(--line);padding:22px 0}
@@ -152,12 +157,13 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
   .author .wrap{grid-template-columns:1fr}
   .photo{max-width:360px;margin:0 auto}
   .grid3,.steps{grid-template-columns:1fr 1fr}
+  .two{grid-template-columns:1fr}
   .stats .wrap{grid-template-columns:1fr 1fr}
   .stat:nth-child(2){border-right:0}
   .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
   section{padding:72px 0}
 }
-@media(max-width:560px){.grid3,.steps{grid-template-columns:1fr}}
+@media(max-width:560px){.grid3,.steps,.two{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -261,15 +267,30 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
   </div>
 </section>
 
-<!-- DEPOIMENTOS -->
+<!-- PARA QUEM É -->
 <section class="mods">
   <div class="wrap center">
-    <span class="eyebrow">Resultados</span>
-    <h2>Quem já está dentro</h2>
-    <div class="grid3" style="text-align:left">
-      <blockquote class="card quote rv">“[ Depoimento real do aluno ]”<footer>— Nome, profissão</footer></blockquote>
-      <blockquote class="card quote rv">“[ Depoimento real do aluno ]”<footer>— Nome, profissão</footer></blockquote>
-      <blockquote class="card quote rv">“[ Depoimento real do aluno ]”<footer>— Nome, profissão</footer></blockquote>
+    <span class="eyebrow">Para quem é</span>
+    <h2>A CCIA School é para você se…</h2>
+    <div class="two">
+      <div class="card rv">
+        <h3>✅ Isso é para você</h3>
+        <ul class="chk">
+          <li>Nunca estudou IA e quer entender do começo, sem se sentir perdido.</li>
+          <li>Já usou o ChatGPT, mas sente que usa só 10% do que ele pode fazer.</li>
+          <li>Quer ganhar tempo e produtividade no trabalho ou no próprio negócio.</li>
+          <li>Quer saber qual ferramenta usar em cada situação, sem perder tempo testando.</li>
+        </ul>
+      </div>
+      <div class="card rv">
+        <h3>🎯 Ao final, você vai saber</h3>
+        <ul class="chk">
+          <li>Explicar o que é IA e os principais termos, sem decorar jargão.</li>
+          <li>Escolher entre Claude, ChatGPT e Gemini conforme a tarefa.</li>
+          <li>Organizar seu conhecimento e sua rotina com Notion e um Segundo Cérebro.</li>
+          <li>Criar automações, agentes e ferramentas que trabalham por você.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
