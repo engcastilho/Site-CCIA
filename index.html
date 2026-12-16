@@ -117,14 +117,12 @@ nav .btn{padding:10px 22px;font-size:14px;color:#fff}
 .mod img{display:block;width:100%;height:100%;object-fit:cover}
 .mod::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.22),transparent 45%)}
 .mod.in:hover::after{opacity:1}
-.mod.txt{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px}
-.mod.txt h3{word-spacing:.1em;display:inline-block;padding:.12em .25em .18em;font-family:var(--serif);font-style:italic;font-size:32px;line-height:1.05;background:linear-gradient(90deg,#fff,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
 .mod.more{display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:radial-gradient(ellipse at 50% 40%,rgba(124,58,237,.35),#161417 70%);border-style:dashed;border-color:var(--purple)}
 .mod.more span{word-spacing:.1em;display:inline-block;padding:.1em .25em .18em;font-family:var(--serif);font-style:italic;font-weight:700;font-size:36px;line-height:1.1;color:var(--lilac)}
 .mod.more{grid-column:1/-1;aspect-ratio:auto;min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 50%,rgba(124,58,237,.35),#161417 75%);border-style:dashed;border-color:var(--purple)}
 .mod.more span{word-spacing:.1em;display:inline-block;padding:.1em .25em .18em;font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(28px,4vw,44px);line-height:1.1;color:var(--lilac)}
 @media(prefers-reduced-motion:reduce){.mod{opacity:1;transform:none;transition:none}.mod.in{animation:none}}
-@media(max-width:860px){.modgrid{grid-template-columns:repeat(2,1fr);gap:14px}.mod.txt{padding:6px}.mod.txt h3{font-size:clamp(17px,4.9vw,28px);padding:.12em .08em .18em}}
+@media(max-width:860px){.modgrid{grid-template-columns:repeat(2,1fr);gap:14px}}
 /* author */
 .author .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
 .author ul{list-style:none;margin-top:24px;display:grid;gap:12px}
@@ -259,7 +257,7 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
   </div>
   <div class="wrap"><div class="modgrid">
       <div class="mod"><img src="assets/modulos/historia-da-ia.jpg" alt="História da IA" loading="lazy" width="540" height="960"></div>
-      <div class="mod txt"><h3>Princípios e fundamentos</h3></div>
+      <div class="mod"><img src="assets/modulos/principios-e-fundamentos.jpg" alt="Princípios e fundamentos" loading="lazy" width="540" height="960"></div>
       <div class="mod"><img src="assets/modulos/claude.jpg" alt="Claude" loading="lazy" width="540" height="960"></div>
       <div class="mod"><img src="assets/modulos/chatgpt.jpg" alt="ChatGPT" loading="lazy" width="540" height="960"></div>
       <div class="mod"><img src="assets/modulos/gemini.jpg" alt="Gemini" loading="lazy" width="540" height="960"></div>
