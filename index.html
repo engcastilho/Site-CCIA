@@ -137,7 +137,10 @@ nav .btn{padding:10px 22px;font-size:14px;color:#fff}
 .price-box .price small{font-size:22px;font-family:var(--sans);font-style:normal;font-weight:500;color:var(--muted)}
 .price-box ul{list-style:none;text-align:left;margin:28px 0 32px;display:grid;gap:12px}
 .price-box li::before{content:"✓";color:var(--purple2);font-weight:700;margin-right:10px}
-.price-box .btn{width:100%}
+.price-box .btn{width:100%;position:relative;overflow:hidden;isolation:isolate}
+.price-box .btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,#22c55e,#15803d);opacity:0;transition:opacity .3s}
+.price-box .btn:hover,.price-box .btn:focus-visible{box-shadow:0 14px 50px -8px #22c55e;transition:transform .2s,box-shadow .3s}
+.price-box .btn:hover::before,.price-box .btn:focus-visible::before{opacity:1}
 .guar{margin-top:18px;font-size:13px;color:var(--muted)}
 
 /* testimonials */
