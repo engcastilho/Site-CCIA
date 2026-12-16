@@ -164,6 +164,12 @@ details p{color:var(--muted);margin-top:12px}
 .final{background:radial-gradient(ellipse 60% 80% at 50% 100%,rgba(124,58,237,.35),transparent 70%)}
 footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:13px;text-align:center}
 
+/* tarja de início das aulas */
+.launch{display:flex;align-items:center;justify-content:center;gap:14px;padding:20px 24px;background:linear-gradient(90deg,#4c1d95,#7c3aed 50%,#4c1d95);color:#fff;text-align:center;border-block:1px solid rgba(255,255,255,.18)}
+.launch .ic{font-size:26px;line-height:1}
+.launch p{font-size:16px;text-wrap:balance}
+.launch b{font-weight:700}
+@media(max-width:560px){.launch{flex-direction:column;gap:6px;padding:18px 20px}.launch p{font-size:15px}}
 /* reveal */
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
 .rv.in{opacity:1;transform:none}
@@ -371,6 +377,11 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
     <a href="https://pay.kiwify.com.br/mHI84ZI" class="btn" rel="noopener">Quero entrar na CCIA School →</a>
   </div>
 </section>
+
+<div class="launch" role="note">
+  <span class="ic">📅</span>
+  <p><b>Aulas disponíveis a partir de 01 de janeiro de 2027.</b> Iniciaremos a partir daí.</p>
+</div>
 
 <footer class="site">© <span id="y"></span> CCIA School · Todos os direitos reservados · <a href="#">Termos</a> · <a href="#">Privacidade</a></footer>
 
