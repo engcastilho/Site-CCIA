@@ -39,22 +39,24 @@ h2{font-family:var(--serif);font-style:italic;font-size:clamp(32px,5vw,52px);lin
 /* nav */
 header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(12,11,16,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-family:var(--serif);font-style:italic;font-weight:700;font-size:30px;color:var(--purple2)}
+.logo img{display:block;height:36px;width:auto}
 nav{display:flex;gap:28px;align-items:center;font-size:14px;color:var(--muted)}
 nav a:hover{color:#fff}
 nav .btn{padding:10px 22px;font-size:14px;color:#fff}
 
 /* hero */
-.hero{padding:160px 0 100px;position:relative;overflow:hidden;
-  background:radial-gradient(ellipse 70% 60% at 70% 30%,rgba(124,58,237,.35),transparent 70%),radial-gradient(ellipse 50% 50% at 10% 80%,rgba(91,33,182,.25),transparent 70%)}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.hero h1{font-family:var(--serif);font-style:italic;font-weight:800;font-size:clamp(44px,7vw,84px);line-height:1;letter-spacing:-.03em;margin-bottom:24px}
-.hero p{font-size:20px;color:#c9c5d9;max-width:520px;margin-bottom:36px}
-.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
-.trust{display:flex;gap:24px;margin-top:36px;color:var(--muted);font-size:14px;flex-wrap:wrap}
+.hero{padding:68px 0 80px;background:radial-gradient(ellipse 60% 50% at 50% 70%,rgba(124,58,237,.22),transparent 70%)}
+.banner{max-width:1280px;margin:0 auto;position:relative}
+.banner img{display:block;width:100%;height:auto}
+.banner::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--bg))}
+.hero-copy{text-align:center;margin-top:-20px;position:relative;z-index:1}
+.hero h1{font-family:var(--serif);font-style:italic;font-weight:800;font-size:clamp(32px,5vw,56px);line-height:1.1;letter-spacing:-.02em;margin-bottom:20px;max-width:860px;margin-inline:auto}
+.hero p{font-size:19px;color:#c9c5d9;max-width:620px;margin:0 auto 32px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.trust{display:flex;gap:24px;margin-top:32px;color:var(--muted);font-size:14px;flex-wrap:wrap;justify-content:center}
 .trust b{color:#fff}
-.photo{aspect-ratio:4/5;border-radius:24px;border:1px solid var(--line);background:linear-gradient(160deg,#241a3d,#0f0d16);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px;text-align:center;padding:24px;position:relative;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo{aspect-ratio:4/5;border-radius:24px;border:1px solid var(--line);background:#0f0d16;position:relative;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:top;position:absolute;inset:0}
 
 /* stats */
 .stats{padding:0;border-block:1px solid var(--line);background:var(--bg2)}
@@ -120,8 +122,7 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
 
 @media(max-width:860px){
   nav a:not(.btn){display:none}
-  .hero{padding-top:120px}
-  .hero .wrap,.author .wrap{grid-template-columns:1fr}
+  .author .wrap{grid-template-columns:1fr}
   .photo{max-width:360px;margin:0 auto}
   .grid3,.modgrid{grid-template-columns:1fr 1fr}
   .stats .wrap{grid-template-columns:1fr 1fr}
@@ -136,7 +137,7 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
 
 <header>
   <div class="wrap">
-    <a href="#" class="logo">CCIA</a>
+    <a href="#" class="logo"><img src="assets/logo.png" alt="CCIA" height="36"></a>
     <nav>
       <a href="#metodo">Por que a CCIA</a>
       <a href="#modulos">Módulos</a>
@@ -149,23 +150,19 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
 
 <!-- HERO -->
 <section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Aprenda Inteligência Artificial</span>
-      <h1><span class="grad">CCIA</span> School<br><span style="color:var(--purple2)">Potencialize</span> o que você é capaz de fazer.</h1>
-      <p>Do zero ao uso profissional: aprenda a dominar Claude, ChatGPT e Gemini e a gerir sua vida e seu negócio com IA, em aulas diretas e práticas.</p>
-      <div class="cta">
-        <a href="#oferta" class="btn">Quero começar agora →</a>
-        <a href="#modulos" class="btn ghost">Ver o conteúdo</a>
-      </div>
-      <div class="trust">
-        <span><b>Acesso imediato</b> à plataforma</span>
-        <span><b>Aulas</b> no seu ritmo</span>
-        <span><b>Suporte</b> dedicado</span>
-      </div>
+  <div class="banner"><img src="assets/banner.jpg" alt="CCIA School — Aprenda Inteligência Artificial. Potencialize o que você é capaz de fazer." fetchpriority="high"></div>
+  <div class="wrap hero-copy">
+    <h1>Domine a IA e <span style="color:var(--purple2)">potencialize</span> o que você é capaz de fazer.</h1>
+    <p>Do zero ao uso profissional: aprenda Claude, ChatGPT e Gemini e a gerir sua vida e seu negócio com IA, em aulas diretas e práticas.</p>
+    <div class="cta">
+      <a href="#oferta" class="btn">Quero começar agora →</a>
+      <a href="#modulos" class="btn ghost">Ver o conteúdo</a>
     </div>
-    <!-- Troque por: <img src="assets/professor.jpg" alt="Professor da CCIA School"> -->
-    <div class="photo">[ Foto do professor — assets/professor.jpg ]</div>
+    <div class="trust">
+      <span><b>Acesso imediato</b> à plataforma</span>
+      <span><b>Aulas</b> no seu ritmo</span>
+      <span><b>Suporte</b> dedicado</span>
+    </div>
   </div>
 </section>
 
@@ -213,7 +210,7 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
 <!-- PROFESSOR -->
 <section id="professor" class="author">
   <div class="wrap">
-    <div class="photo rv">[ Foto 2 do professor ]</div>
+    <div class="photo rv"><img src="assets/professor.jpg" alt="Professor da CCIA School" loading="lazy"></div>
     <div class="rv">
       <span class="eyebrow">Seu professor</span>
       <h2>Michael Douglas</h2>
