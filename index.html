@@ -10,13 +10,20 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700;1,800&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Open Sauce Sans';font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/open-sauce-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce Sans';font-weight:500;font-style:normal;font-display:swap;src:url(assets/fonts/open-sauce-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce Sans';font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/open-sauce-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce Sans';font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/open-sauce-sans-latin-700-normal.woff2) format('woff2')}
+/* Scholar (fonte comercial): coloque os arquivos em assets/fonts/ com estes nomes. Enquanto não existirem, usa Playfair Display. */
+@font-face{font-family:'Scholar';font-weight:400 800;font-style:italic;font-display:swap;src:url(assets/fonts/Scholar-Italic.woff2) format('woff2'),url(assets/fonts/Scholar-Italic.otf) format('opentype')}
+@font-face{font-family:'Scholar';font-weight:400 800;font-style:normal;font-display:swap;src:url(assets/fonts/Scholar-Regular.woff2) format('woff2'),url(assets/fonts/Scholar-Regular.otf) format('opentype')}
 :root{
   --bg:#0c0b10; --bg2:#14121b; --card:#17141f; --line:#2a2538;
   --purple:#7c3aed; --purple2:#a78bfa; --lilac:#e9ddff;
   --text:#ecebf2; --muted:#9a96ad;
-  --serif:'Playfair Display',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  --serif:'Scholar','Playfair Display',Georgia,serif; --sans:'Open Sauce Sans',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
