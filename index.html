@@ -62,16 +62,24 @@ nav a:hover{color:#fff}
 nav .btn{padding:10px 22px;font-size:14px;color:#fff}
 
 /* hero */
-.hero{padding:106px 0 80px;background:radial-gradient(ellipse 60% 50% at 50% 70%,rgba(124,58,237,.22),transparent 70%)}
-.banner{max-width:1280px;margin:0 auto;position:relative}
-.banner img{display:block;width:100%;height:auto}
-.banner::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--bg))}
-.hero-copy{text-align:center;margin-top:-20px;position:relative;z-index:1}
-.hero h1{font-family:var(--serif);font-style:italic;font-weight:800;font-size:clamp(32px,5vw,56px);line-height:1.1;letter-spacing:-.02em;margin-bottom:20px;max-width:860px;margin-inline:auto}
-.hero p{font-size:19px;color:#c9c5d9;max-width:620px;margin:0 auto 32px}
-.hero .cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
-.trust{display:flex;gap:24px;margin-top:32px;color:var(--muted);font-size:14px;flex-wrap:wrap;justify-content:center}
+.hero{padding:132px 0 70px;position:relative;overflow:hidden;background:radial-gradient(ellipse 70% 60% at 75% 45%,rgba(124,58,237,.30),transparent 70%)}
+.smoke{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
+.s1{width:520px;height:520px;right:-120px;top:-80px;background:rgba(91,33,182,.55)}
+.s2{width:620px;height:520px;left:-220px;bottom:-160px;background:rgba(76,29,149,.45)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:0;align-items:end;max-width:1280px}
+.lockup{display:flex;align-items:flex-end;gap:0;margin-bottom:6px}
+.lk-logo{width:clamp(190px,25vw,320px);height:auto;display:block}
+.lk-school{font-family:var(--serif);font-style:italic;font-weight:800;font-size:clamp(64px,9vw,120px);line-height:.9;letter-spacing:-.04em;margin-left:-.05em;padding:.05em .18em .1em .02em;background:linear-gradient(90deg,#fff,var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;transform:translateY(.1em)}
+.lk-tag{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;margin-bottom:34px}
+.lk-tag span{font-family:var(--serif);font-style:italic;letter-spacing:.14em;font-size:14px;color:#d9ccf5}
+.lk-tag em{font-family:var(--serif);font-size:15px;color:var(--purple2)}
+.hero h1{font-family:var(--serif);font-style:italic;font-weight:800;font-size:clamp(30px,3.8vw,48px);line-height:1.12;letter-spacing:-.02em;margin-bottom:18px}
+.hero p{font-size:18px;color:#c9c5d9;max-width:560px;margin-bottom:30px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;margin-top:28px;color:var(--muted);font-size:14px;flex-wrap:wrap}
 .trust b{color:#fff}
+.hero-photo{position:relative;align-self:end}
+.hero-photo img{display:block;width:122%;max-width:none;margin-left:-14%;height:auto;-webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,#000 80%,transparent 100%)}
 .photo{aspect-ratio:4/5;border-radius:24px;border:1px solid var(--line);background:#0f0d16;position:relative;overflow:hidden}
 .photo.cut{background:radial-gradient(ellipse 80% 60% at 50% 35%,rgba(124,58,237,.65),transparent 75%),linear-gradient(170deg,#241a3d,#0c0b10)}
 .photo.cut img{object-position:center 30%;object-fit:cover}
@@ -155,6 +163,15 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
 @media(max-width:860px){
   nav a:not(.btn){display:none}
   .author .wrap{grid-template-columns:1fr}
+  .hero{padding-top:118px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-photo{max-width:380px;margin:8px auto 0;order:-1}
+  .hero-photo img{width:100%;margin-left:0}
+  .lk-logo{width:min(42vw,260px)}
+  .lk-school{font-size:min(13.5vw,110px)}
+  .hero-main{text-align:center}
+  .lockup,.lk-tag,.hero .cta,.trust{justify-content:center}
+  .hero p{margin-inline:auto}
   .photo{max-width:360px;margin:0 auto}
   .grid3,.steps{grid-template-columns:1fr 1fr}
   .two{grid-template-columns:1fr}
@@ -184,19 +201,27 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
 
 <!-- HERO -->
 <section class="hero">
-  <div class="banner"><img src="assets/banner.jpg" alt="CCIA School — Aprenda Inteligência Artificial. Potencialize o que você é capaz de fazer." fetchpriority="high"></div>
-  <div class="wrap hero-copy">
-    <h1>Aprenda IA <span style="color:var(--purple2)">do zero</span>, mesmo sem entender nada de tecnologia.</h1>
-    <p>Da história da IA até o uso no dia a dia: você entende a linguagem dos termos, conhece as principais ferramentas e aprende a usá-las, passo a passo e sem complicação.</p>
-    <div class="cta">
-      <a href="#oferta" class="btn">Quero começar agora →</a>
-      <a href="#modulos" class="btn ghost">Ver o conteúdo</a>
+  <div class="smoke s1"></div><div class="smoke s2"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-main">
+      <div class="lockup">
+        <img class="lk-logo" src="assets/logo.png" alt="CCIA" fetchpriority="high">
+        <span class="lk-school">School</span>
+      </div>
+      <div class="lk-tag"><span>Aprenda Inteligência Artificial</span><em>Potencialize o que você é capaz de fazer</em></div>
+      <h1>Aprenda IA <span style="color:var(--purple2)">do zero</span>, mesmo sem entender nada de tecnologia.</h1>
+      <p>Da história da IA até o uso no dia a dia: você entende a linguagem dos termos, conhece as principais ferramentas e aprende a usá-las, passo a passo e sem complicação.</p>
+      <div class="cta">
+        <a href="#oferta" class="btn">Quero começar agora →</a>
+        <a href="#modulos" class="btn ghost">Ver o conteúdo</a>
+      </div>
+      <div class="trust">
+        <span><b>Acesso imediato</b> à plataforma</span>
+        <span><b>Aulas</b> no seu ritmo</span>
+        <span><b>Suporte</b> dedicado</span>
+      </div>
     </div>
-    <div class="trust">
-      <span><b>Acesso imediato</b> à plataforma</span>
-      <span><b>Aulas</b> no seu ritmo</span>
-      <span><b>Suporte</b> dedicado</span>
-    </div>
+    <div class="hero-photo"><img src="assets/professor-hero.png" alt="Michael Castilho, professor da CCIA School"></div>
   </div>
 </section>
 
