@@ -87,7 +87,7 @@ nav .btn{padding:10px 22px;font-size:14px;color:#fff}
 .stat{padding:36px 12px;border-right:1px solid var(--line)}
 .stat:last-child{border:0}
 .stat b{word-spacing:.06em;display:block;font-family:var(--serif);font-style:italic;font-size:44px;color:var(--lilac)}
-.stat span{color:var(--muted);font-size:14px}
+.stat span{display:block;color:var(--muted);font-size:14px;max-width:210px;margin:4px auto 0}
 
 /* pain / benefits */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
@@ -184,7 +184,7 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
   .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
   section{padding:72px 0}
 }
-@media(max-width:560px){.grid3,.steps,.two{grid-template-columns:1fr}}
+@media(max-width:560px){.grid3,.steps,.two{grid-template-columns:1fr}.stat b{font-size:34px}.stat{padding:28px 8px}}
 </style>
 </head>
 <body>
@@ -228,10 +228,10 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
 <!-- STATS (ajuste os números reais) -->
 <section class="stats">
   <div class="wrap">
-    <div class="stat"><b>12</b><span>módulos completos</span></div>
-    <div class="stat"><b>XX+</b><span>aulas práticas</span></div>
-    <div class="stat"><b>XX+</b><span>alunos</span></div>
-    <div class="stat"><b>100%</b><span>do zero, no seu ritmo</span></div>
+    <div class="stat"><b>12+</b><span>módulos e muito mais</span></div>
+    <div class="stat"><b>Aulas</b><span>teóricas e práticas</span></div>
+    <div class="stat"><b>Gravadas</b><span>para assistir a qualquer momento</span></div>
+    <div class="stat"><b>Fundador</b><span>seja um aluno fundador e tenha benefícios futuros</span></div>
   </div>
 </section>
 
@@ -338,6 +338,8 @@ footer.site{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);f
         <li>Do zero: história, termos, ferramentas e prática</li>
         <li>Claude, ChatGPT, Gemini e Notion passo a passo</li>
         <li>Acesso por 1 ano à plataforma</li>
+        <li>Aulas teóricas e práticas, gravadas para assistir a qualquer momento</li>
+        <li>Aluno fundador: benefícios futuros</li>
         <li>Suporte para tirar dúvidas</li>
         <li>Atualizações de conteúdo durante o acesso</li>
       </ul>
